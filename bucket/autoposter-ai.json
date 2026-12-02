@@ -1,0 +1,28 @@
+{
+    "version": "1.0.0",
+    "description": "Schedule and publish social media posts with AI.",
+    "homepage": "https://autoposter.ai",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://autoposter.ai/terms"
+    },
+    "notes": "Requires Microsoft Edge WebView2 Runtime (preinstalled on Windows 11).",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/autoposterai/desktop/releases/download/v1.0.0/AutoPosterAI_1.0.0_x64-portable.zip",
+            "hash": "a069592fd47e5c1865b01c02a34749b5a7a60eface78cc6dc284932b55804fb3"
+        }
+    },
+    "bin": "AutoPosterAI.exe",
+    "shortcuts": [["AutoPosterAI.exe", "Auto Poster AI"]],
+    "checkver": {
+        "github": "https://github.com/autoposterai/desktop"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/autoposterai/desktop/releases/download/v$version/AutoPosterAI_$version_x64-portable.zip"
+            }
+        }
+    }
+}
